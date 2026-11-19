@@ -25,7 +25,8 @@
         "ms-python.python",
         "ms-vscode.cmake-tools",
         "ranch-hand-robotics.rde-pack",
-        "xaver.clang-format"
+        "xaver.clang-format",
+        "charliermarsh.ruff"
       ]
     }
   },
