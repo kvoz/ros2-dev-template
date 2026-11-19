@@ -8,6 +8,10 @@
         "/workspaces/robot_ws/install/my_service_server/lib/python3.12/site-packages",
         "/workspaces/robot_ws/install/my_service_client/lib/python3.12/site-packages",
         "/workspaces/robot_ws/install/my_service_interfaces/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_custom_interface/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/build/my_calculate_action",
+        "/workspaces/robot_ws/install/my_calculate_action/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_action_interface/lib/python3.12/site-packages",
         "/opt/ros/jazzy/lib/python3.12/site-packages"
     ],
     "python.analysis.extraPaths": [
@@ -17,6 +21,10 @@
         "/workspaces/robot_ws/install/my_service_server/lib/python3.12/site-packages",
         "/workspaces/robot_ws/install/my_service_client/lib/python3.12/site-packages",
         "/workspaces/robot_ws/install/my_service_interfaces/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_custom_interface/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/build/my_calculate_action",
+        "/workspaces/robot_ws/install/my_calculate_action/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_action_interface/lib/python3.12/site-packages",
         "/opt/ros/jazzy/lib/python3.12/site-packages"
     ],
     "cmake.autoDetectSourceDirectory": false
