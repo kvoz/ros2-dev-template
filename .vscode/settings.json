@@ -2,9 +2,21 @@
     "ROS2.distro": "jazzy",
     "cmake.sourceDirectory": "/workspaces/robot_ws/unitree_lidar_sdk",
     "python.autoComplete.extraPaths": [
+        "/workspaces/robot_ws/build/simple_timer",
+        "/workspaces/robot_ws/install/simple_timer/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/build/my_service_server",
+        "/workspaces/robot_ws/install/my_service_server/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_service_client/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_service_interfaces/lib/python3.12/site-packages",
         "/opt/ros/jazzy/lib/python3.12/site-packages"
     ],
     "python.analysis.extraPaths": [
+        "/workspaces/robot_ws/build/simple_timer",
+        "/workspaces/robot_ws/install/simple_timer/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/build/my_service_server",
+        "/workspaces/robot_ws/install/my_service_server/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_service_client/lib/python3.12/site-packages",
+        "/workspaces/robot_ws/install/my_service_interfaces/lib/python3.12/site-packages",
         "/opt/ros/jazzy/lib/python3.12/site-packages"
     ],
     "cmake.autoDetectSourceDirectory": false
